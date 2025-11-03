@@ -1,0 +1,13 @@
+{
+  "runtime": "nodejs18.x",
+  "version": "1.0",
+  "environment": {
+    "HUBSPOT_PRIVATE_APP_ACCESS_TOKEN": ""
+  },
+  "endpoints": {
+    "createContact": {
+      "method": "POST",
+      "file": "create-contact.js"
+    }
+  }
+}
